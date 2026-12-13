@@ -56,3 +56,7 @@ Route::get('/register', [RegisterController::class, 'showRegister'])
 
 Route::post('/register', [RegisterController::class, 'register'])
     ->name('register.process');
+
+Route::get('/api/menus', function () {
+    return \App\Models\Menu::all();
+});
